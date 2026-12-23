@@ -1,0 +1,9 @@
+ID,Tier,Description,Criterion,Value,Status
+C1,Core (primary),The joint near/far fit gives a lower expected limit than the single spectrum,"R_cat(L0, x = 0) < 1 and its paired-bootstrap 95% upper bound < 1","[0.9637456165, 0.9719497935]",CONFIRMED
+C2,Core,The size of the pilot gain replicates,"|R_cat(L0, x = 0) - R_pilot| < 0.05","[0.9637456165, 0.9267623696, 0.0369832469]",CONFIRMED
+C3,Core,The gain survives each shared background variation,"R_cat(L0, x = 0) < 1 in all six fixed scenarios","[0.9060797963, 0.9653249482, 0.9336594469, 0.9309296997, 0.9488347804, 0.9114565299]",CONFIRMED
+C4,Core,The gain survives a non-zero overlay,"R_cat(L0, x = 100) < 1",0.8188097957,CONFIRMED
+S1,Secondary,The category gain is smaller without the longitudinal term,"R_cat(L1, x = 0) > R_cat(L0, x = 0)","[0.9407055661, 0.9637456165]",REFUTED
+S2,Secondary,The overlay gain is resolved,"paired-bootstrap 95% upper bound of R_cat(L0, x = 100) < 1","[0.8188097957, 0.918551061]",CONFIRMED
+D1,Diagnostic,Releasing the full-tag cut weakens the joint limit (pilot direction),"UL_joint(released)/UL_joint(cut) > 1 (L0, x = 0)",2.1181317275,CONFIRMED
+OVERALL,,Overall verdict,,,SUPPORTED
